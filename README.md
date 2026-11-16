@@ -14,7 +14,9 @@ A catalogue of government geoscience data portals for mineral exploration. For e
 
 The list is not complete. It started with national surveys and the main mining states and provinces, and some are still missing (in the US, for example, Utah, Wyoming and New Mexico). [Suggest a portal](../../issues/new?template=new-portal.yml). Mining title registers (tenement and claim systems) are out of scope unless a geoscience portal also holds them. Not every portal here is open data: check each licence.
 
-Curated by [XploraHub](https://xplorahub.com), open ground for exploration & mining technology. For open-source software, see [Awesome mineral exploration](https://github.com/XploraHub/awesome-mineral-exploration).
+Curated by [XploraHub](https://xplorahub.com), open ground for exploration & mining technology. For open-source software, see [Awesome mineral exploration](https://github.com/XploraHub/awesome-mineral-exploration) and [Awesome mining](https://github.com/XploraHub/awesome-mining).
+
+<a href="https://xplorahub.com/connect?ref=github-geoscience-data-portals"><img src="https://raw.githubusercontent.com/XploraHub/.github/main/profile/assets/connect-ai.png" alt="Connect AI, free: XploraHub in Claude and ChatGPT. Ask your assistant for experts, companies, open-source tools and the news. xplorahub.com/connect" width="100%"></a>
 
 ## Use the data
 
