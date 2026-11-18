@@ -175,7 +175,7 @@ The tables below and the files above are generated from `data/`. Each portal's c
 
 One caveat applies to every drillhole and geochemistry dataset here: samples sit where companies chose to explore. Ground with no data has usually not been tested; it is not evidence of no mineralisation. Models trained on these datasets can learn where people looked as well as where the ore is.
 
-Connecting to a service, through QGIS or anything else, is using the agency's service: its terms apply, and so does the licence of any data you take from it. The files here only list public addresses; they copy no data.
+Connecting to a service, through QGIS or anything else, is using the agency's service: its terms apply, and so does the licence of any data you take from it. The files here only list public addresses; they copy no data. XploraHub is not affiliated with any of these agencies.
 
 Spotted something wrong or out of date? [Open an issue](../../issues/new/choose); no editing needed. To add a portal, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
